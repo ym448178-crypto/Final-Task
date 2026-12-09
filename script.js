@@ -1,7 +1,7 @@
 function welcomeMessage() {
-    const welcomeEl = document.getElementById("welcome");
+const welcomeEl = document.getElementById("welcome");
 
-    if (welcomeEl) {
+ if (welcomeEl) {
         welcomeEl.textContent = "أهلاً بكِ في بحث التجارة الإلكترونية (E-Commerce Research)!";
     }
 
