@@ -21,8 +21,6 @@ body {
     padding-bottom: 6px;
     margin-top: 30px;
 }
-
-/* بيانات الطالب والفقرات */
 p {
     margin: 8px 0;
     font-size: 1.05rem;
@@ -35,7 +33,7 @@ hr {
     margin: 20px 0;
 }
 
-/* القوائم */
+
 ul {
     background-color: #ffffff;
     padding: 15px 35px;
@@ -49,7 +47,7 @@ li {
     color: #334155;
 }
 
-/* تنسيق الصورة */
+
 img {
     display: block;
     margin: 15px auto;
@@ -60,7 +58,7 @@ img {
     box-shadow: 0 4px 10px rgba(148, 163, 184, 0.16);
 }
 
-/* تنسيق الجدول بألوان فاتحة */
+
 table {
     width: 100%;
     border-collapse: collapse;
@@ -93,7 +91,7 @@ tr:hover {
     background-color: #eff6ff;
 }
 
-/* تنسيق الروابط */
+
 a {
     color: #2563eb;
     text-decoration: none;
